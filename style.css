@@ -1,20 +1,26 @@
 #page {
   max-width: 1280px;
   width: 1280px;
-  height: 3279px;
+  height: 3280px;
+  font-family: "Open Sans", sans-serif;
   margin: auto;
   background-color: #F5F4F0;
   border-radius: 4px;
-  font-family: "Open Sans", sans-serif;
-  padding: 65px;
   box-sizing: border-box;
-
+  padding: 65px;
+}
+.end {
+  color: #696969;
+  font-size: 16px;
+text-align: center;
+font-style: italic;
 }
 
 h1 {
   color: #1B1B1B;
   font-size: 36px;
  font-weight: bold;
+
 }
 
 #page p {
@@ -37,7 +43,6 @@ h5 {
 body {
  background-color: #29292E;
  background-size: cover;
- border-radius: 40px;
  margin: 80px;
  box-sizing: border-box;
 }
@@ -52,6 +57,13 @@ img.turismo {
   width: 1120px;
   height: 350px;
   border-radius: 28px;
+}
+
+ .footer{
+text-align: center;
+color:#696969;
+font-style: italic;
+
 }
 
 
