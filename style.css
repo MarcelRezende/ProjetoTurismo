@@ -3,11 +3,24 @@
   width: 1280px;
   height: 3280px;
   font-family: "Open Sans", sans-serif;
-  margin: auto;
+margin: auto;
   background-color: #F5F4F0;
   border-radius: 4px;
   box-sizing: border-box;
-  padding: 65px;
+  padding: 80px;
+}
+
+.info{
+color: #333333;
+margin: auto;
+
+}
+
+hr {
+  height: 0px;
+  color: #696969;
+  width: 93%;
+
 }
 .end {
   color: #696969;
@@ -20,7 +33,6 @@ h1 {
   color: #1B1B1B;
   font-size: 36px;
  font-weight: bold;
-
 }
 
 #page p {
@@ -38,25 +50,34 @@ h5 {
   color: #E1624F;
   font-size: 16px;
   font-weight: bold;
+  text-transform: uppercase;
 }
 
 body {
  background-color: #29292E;
  background-size: cover;
  margin: 80px;
- box-sizing: border-box;
 }
 
 img.busan {
-  width: 1120px;
+  width: 100%;
+  display: block;
   height: 660px;
   border-radius: 28px;
 }
 
 img.turismo {
-  width: 1120px;
-  height: 350px;
-  border-radius: 28px;
+    width: 100%;
+    height: 350px;
+    border-radius: 28px;
+    display: block;
+    margin: auto;
+    padding: 10px;
+}
+
+#page ol {
+  margin: 0;
+  padding-left: 0;
 }
 
  .footer{
@@ -65,5 +86,11 @@ color:#696969;
 font-style: italic;
 
 }
+
+main {
+  text-align: justify;
+
+}
+
 
 
