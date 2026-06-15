@@ -10,10 +10,22 @@ margin: auto;
   padding: 80px;
 }
 
+.title {
+  margin-left:40px;
+}
+
 .info{
 color: #333333;
 margin: auto;
+}
 
+#templo ol {
+  padding-left: 0px;
+}
+
+#templo .turismo {
+  width: 100%;
+  padding-left: 0px;
 }
 
 hr {
@@ -70,14 +82,14 @@ img.turismo {
     width: 100%;
     height: 350px;
     border-radius: 28px;
-    display: block;
+    padding-left: 0px;
     margin: auto;
     padding: 10px;
 }
 
-#page ol {
-  margin: 0;
-  padding-left: 0;
+#page ol.title {
+  margin: 0px;
+  padding-left: 28px;
 }
 
  .footer{
@@ -91,6 +103,7 @@ main {
   text-align: justify;
 
 }
+
 
 
 
