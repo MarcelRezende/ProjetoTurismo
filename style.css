@@ -11,7 +11,39 @@ margin: auto;
 }
 
 .title {
-  margin-left:40px;
+  margin-left: 40px;
+}
+
+#templo .mintext {
+  font-weight: bold;
+  color:#1B1B1B;
+}
+
+#templo .historia {
+  color: #0C51A7;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+#templo .casais {
+  color:#591B98;
+   font-weight: bold;
+  font-size: 16px;
+}
+
+
+#templo .familia {
+  color:#E5245E;
+   font-weight: bold;
+  font-size: 16px;
+
+}
+
+
+#templo .orcamento {
+  color:#E95E10;
+   font-weight: bold;
+  font-size: 16px;
 }
 
 .info{
@@ -68,7 +100,7 @@ h5 {
 body {
  background-color: #29292E;
  background-size: cover;
- margin: 80px;
+ margin: 60px;
 }
 
 img.busan {
@@ -94,7 +126,7 @@ img.turismo {
 
  .footer{
 text-align: center;
-color:#696969;
+color:#29292E;
 font-style: italic;
 
 }
